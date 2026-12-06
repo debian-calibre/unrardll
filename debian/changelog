@@ -1,3 +1,14 @@
+unrardll (0.1.7+ds1-8) UNRELEASED; urgency=medium
+
+  [ Bastian Germann ]
+  * Revert "Limit architectures that debusine builder works"
+  * Move to main by building with libunrars (Closes: #1156430)
+
+  [ YOKOTA Hiroshi ]
+  * Drop non-free components in CI
+
+ -- YOKOTA Hiroshi <yokota.hgml@gmail.com>  Mon, 07 Dec 2026 00:23:00 +0900
+
 unrardll (0.1.7+ds1-7) unstable; urgency=medium
 
   * Rebuild with Python 3.15
