@@ -1,5 +1,5 @@
 Source: unrardll
-Section: contrib/python
+Section: python
 Testsuite: autopkgtest-pkg-python
 Maintainer: Unrardll maintainer team <team+unrardll@tracker.debian.org>
 Uploaders:
@@ -13,7 +13,7 @@ Build-Depends:
     python3-all-dev,
     python3-psutil,
     python3-setuptools,
-    libunrar-dev
+    libunrars-dev
 Standards-Version: 4.7.4
 XS-Autobuild: yes
 Homepage: https://github.com/kovidgoyal/unrardll
@@ -21,11 +21,12 @@ Vcs-Browser: https://github.com/debian-calibre/unrardll
 Vcs-Git: https://github.com/debian-calibre/unrardll.git
 
 Package: python3-unrardll
-Architecture: amd64 arm64 armhf i386 ppc64el
+Architecture: any
 Depends:
   ${python3:Depends},
   ${shlibs:Depends},
   python3 (>= 3.14.7-2)
+Suggests:
+ libunrar5
 Description: Python wrapper for the unrar shared library
- Python library that provides access to libunrar.
- See also: UnRAR dll https://www.rarlab.com/rar_add.htm
+ Python library that provides access to libunrar or its replacement libunrars.
